@@ -46,7 +46,7 @@ RKI работят с генерационен интервал 4 в двете 
 
 ## 5. Код
 
-[виж файл estR.R]
+виж файл [estR.R](https://github.com/StanTraykov/C19_BG/blob/main/estR.R)
 
 ______________________________________
 * [1] Cori А et al., “A New Framework and Software to Estimate Time-Varying Reproduction Numbers During Epidemics,” Am J Epidemiol, vol. 178, no. 9, pp. 1505–1512, Nov. 2013, https://doi.org/10.1093/aje/kwt133.
