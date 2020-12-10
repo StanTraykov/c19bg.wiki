@@ -1,4 +1,4 @@
-[[https://github.com/StanTraykov/C19_BG/blob/main/example_output/D00_R.jpg|alt="R графика"]]
+[[https://raw.githubusercontent.com/StanTraykov/C19_BG/gh-pages/cur_svg/C00_R.svg|alt="R графика"]]
 
 [4 октомври 2020]
 
