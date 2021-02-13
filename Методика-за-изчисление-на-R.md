@@ -56,7 +56,9 @@ ______________________________________
 * [3] Robert Koch-Institut, “Epidemiologisches Bulletin 17/2020,” https://www.rki.de/DE/Content/Infekt/EpidBull/Archiv/2020/Ausgaben/17_20.pdf?__blob=publicationFile
 * [4] Wallinga J, Lipsitch M, “How generation intervals shape the relationship between growth rates and reproductive numbers,” Proc. R. Soc. B., vol. 274, no. 1609, pp. 599–604, Feb. 2007, https://doi.org/10.1098/rspb.2006.3754.
 * [5] Ferretti L et al., “The timing of COVID-19 transmission,” medRxiv preprint, Sep. 2020. https://doi.org/10.1101/2020.09.04.20188516.
-* [6] Lehtinen S et al., “On the relationship between serial interval, infectiousness profile and generation time,” medRxiv preprint, Sep. 2020. https://doi.org/10.1101/2020.09.18.20197210.
+* [6] Lehtinen S et al., “On the relationship between serial interval, infectiousness profile and generation time,” medRxiv preprint, Sep. 2020. https://doi.org/10.1101/2020.09.18.20197210. [Now published: Lehtinen S et al., “On the relationship
+between serial interval, infectiousness profile
+and generation time,” J. R. Soc. Interface 18, Jan. 2021, https://doi.org/10.1098/rsif.2020.0756]
 * [7] Robert Koch-Institut, “SARS-CoV-2 Steckbrief zur Coronavirus-Krankheit-2019 (COVID-19).” https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Steckbrief.html
 * [8] Ali ST et al., “Serial interval of SARS-CoV-2 was shortened over time by nonpharmaceutical interventions,” Science, vol. 369, no. 6507, pp. 1106–1109, Aug. 2020, https://doi.org/10.1126/science.abc9004.
 * [9] Prete CA et al., “Serial interval distribution of SARS-CoV-2 infection in Brazil,” Journal of Travel Medicine, taaa115, Jul. 2020, https://doi.org/10.1093/jtm/taaa115.
